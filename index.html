@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Priyanshi ❤️ Rishu</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:black;
+color:white;
+font-family:cursive;
+overflow:hidden;
+text-align:center;
+
+}
+
+.container{
+
+padding:40px;
+margin-top:80px;
+
+}
+
+h1{
+
+font-size:50px;
+color:gold;
+animation: glow 2s infinite;
+
+}
+
+
+@keyframes glow{
+
+50%{
+text-shadow:0 0 30px gold;
+}
+
+}
+
+button{
+
+padding:15px 35px;
+font-size:20px;
+border:none;
+border-radius:50px;
+background:gold;
+cursor:pointer;
+margin-top:30px;
+
+}
+
+button:hover{
+
+transform:scale(1.1);
+
+}
+
+#page2,#page3,#page4{
+
+display:none;
+
+}
+
+
+.shayari{
+
+font-size:24px;
+line-height:45px;
+padding:20px;
+
+}
+
+
+.final{
+
+font-size:40px;
+color:red;
+
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="container" id="page1">
+
+<h1>I LOVE YOU RISHU ❤️</h1>
+
+<br>
+
+<h2>
+You are My Forever....
+</h2>
+
+<br>
+
+<button onclick="next1()">
+NEXT MY LOVE ❤️
+</button>
+
+</div>
+
+
+
+<div class="container" id="page2">
+
+<div class="shayari">
+
+मोहब्बत अगर एक इबादत है,<br>
+तो मेरी हर दुआ में सिर्फ़ तुम हो।<br><br>
+
+अगर सुकून का कोई नाम होता,<br>
+तो वो तुम्हारा नाम होता।<br><br>
+
+मैंने रब से कभी कुछ ज़्यादा नहीं माँगा,<br>
+लेकिन जब तुम्हें माँगा,<br>
+तो उसने मेरी पूरी ज़िन्दगी मुझे दे दी।<br><br>
+
+तुम मेरी आदत भी हो,<br>
+और मेरी सबसे खूबसूरत ज़रूरत भी।<br><br>
+
+अगर मेरी आख़िरी ख़्वाहिश पूछी जाए,<br>
+तो मैं सिर्फ़ इतना कहूँगा.....<br><br>
+
+<b>
+हर जन्म में मुझे मेरी Rishu मिल जाए।
+</b>
+
+</div>
+
+<button onclick="next2()">
+
+FOREVER ❤️
+
+</button>
+
+</div>
+
+
+
+<div class="container" id="page3">
+
+<h1>
+
+PRIYANSHI ❤️ RISHU
+
+</h1>
+
+<br>
+
+<h2>
+
+I WILL CHOOSE YOU<br>
+AGAIN & AGAIN<br>
+IN EVERY LIFETIME
+
+</h2>
+
+<br>
+
+<button onclick="next3()">
+
+ONE LAST QUESTION ❤️
+
+</button>
+
+
+</div>
+
+
+
+<div class="container" id="page4">
+
+<h1>
+
+WILL YOU STAY WITH ME FOREVER?
+
+</h1>
+
+<br><br>
+
+<button onclick="love()">
+
+YES ❤️
+
+</button>
+
+
+<button onclick="love()">
+
+ALWAYS ❤️
+
+</button>
+
+
+</div>
+
+
+
+
+<script>
+
+function next1(){
+
+document.getElementById("page1").style.display="none";
+
+document.getElementById("page2").style.display="block";
+
+}
+
+
+function next2(){
+
+document.getElementById("page2").style.display="none";
+
+document.getElementById("page3").style.display="block";
+
+}
+
+
+function next3(){
+
+document.getElementById("page3").style.display="none";
+
+document.getElementById("page4").style.display="block";
+
+}
+
+
+function love(){
+
+alert("I KNEW YOUR ANSWER MY LOVE ❤️ \n\nFOREVER YOURS \nPRIYANSHI ❤️");
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>
